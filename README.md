@@ -1,16 +1,13 @@
-# flutter_application_1
+# Mobile Programming
 
-A new Flutter project.
+# Identitas
+	Nama: Mohammad Rafi Dzikrul Hakim
+	NIM: 230605110187
+	Kelas: I
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| No  | Praktikum Ke  | Topik Modul  | Repository  | Laporan  |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1  | 1  | Pengenalan Mobile Programming dan Setup Lingkungan  |   | [Modul 1](https://drive.google.com/file/d/1682FCJa3kJBTHnMjKbjVR2tmb3OegZhw/view?usp=sharing "Modul 1")  |
+| 2  | 1  | Widget Row dan Column  | [Modul 2]()  |   |
+| 3  | 2  | Pengaturan Layout Row dan Column di Flutter  |   |   |
+| 4  | 2  | Widget Flexible dan Expanded  |   |   |
